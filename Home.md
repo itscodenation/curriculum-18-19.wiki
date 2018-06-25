@@ -4,4 +4,4 @@ The purpose of this wiki is to allow volunteers who create additional resources 
 
 ### How To Use
 * Navigate to your class type using the sidebar on the right
-* Submit feedback via the link below.
+* Submit curriculum feedback and suggestions via the link below.
