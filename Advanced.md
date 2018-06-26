@@ -12,7 +12,7 @@ If you have created your own project, activity, or lesson, please feel free to s
 ## Unit 1: Fansite
 |Title|Description|
 |:-------|:--------|
-|[Additional slides and simple exercises on positioning](https://drive.google.com/open?id=18HWk8SW6qq25eTVaPkwkl4m-U_OH0zDdVqvkNhuxMng)|descripdksnkzfndklsanlkvndasnkndklnvlndsklvldslanvdlanvlzknkla|
+|[Additional slides and simple exercises on positioning](https://drive.google.com/open?id=18HWk8SW6qq25eTVaPkwkl4m-U_OH0zDdVqvkNhuxMng)|descripdksnkzfndk lsanlkvndasnkndklnv lndsklvldslanvdla nvlzknkla|
 |[More involved do-now for Fixed/Relative/Absolute positioning](https://drive.google.com/openid=1_Ierv0HCjN8GjM7qfoBL3rynkuUfBz7hRDasgCF-bDc)|lzdnklnsZNvlndsznklansklvnkalsn|
 * [Guess the wireframe game](http://dedesigntheweb.com/1/index.html#.WAe5CqOZNN0)
 
