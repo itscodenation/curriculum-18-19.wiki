@@ -1,5 +1,5 @@
 # Advanced Course Resources
-Please provide links to resources you created based on the project it is most relevant to. If you have created your own project please feel free to add that here as well.
+If you have created your own project, activity, or lesson, please feel free to share it on the volunteer Slack channel and submit it via the [feedback form](https://docs.google.com/forms/d/e/1FAIpQLSeLpI-m6UKvIxk97F8R1iidFRaYXJ3dfcUuIjx2Pz0WMfO1SA/viewform) so it can be added to this year's Wiki.
 
 ## Launch 
 
@@ -10,7 +10,8 @@ Please provide links to resources you created based on the project it is most re
 * Git Basic Workflow [Codecademy Lesson](https://www.codecademy.com/learn/learn-git)
 
 ## Unit 1: Fansite
-|:-------:|--------|
+|Title|Description|
+|:-------|:--------|
 |[Additional slides and simple exercises on positioning](https://drive.google.com/open?id=18HWk8SW6qq25eTVaPkwkl4m-U_OH0zDdVqvkNhuxMng)|descripdksnkzfndklsanlkvndasnkndklnvlndsklvldslanvdlanvlzknkla|
 |[More involved do-now for Fixed/Relative/Absolute positioning](https://drive.google.com/openid=1_Ierv0HCjN8GjM7qfoBL3rynkuUfBz7hRDasgCF-bDc)|lzdnklnsZNvlndsznklansklvnkalsn|
 * [Guess the wireframe game](http://dedesigntheweb.com/1/index.html#.WAe5CqOZNN0)
