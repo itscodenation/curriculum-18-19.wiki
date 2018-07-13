@@ -10,10 +10,9 @@ If you have created your own project, activity, or lesson, please feel free to s
 * Git Basic Workflow [Codecademy Lesson](https://www.codecademy.com/learn/learn-git) - Codecademy Git practice
 
 ## Unit 1: Fansite
-*[Additional slides and simple exercises on positioning](https://drive.google.com/open?id=18HWk8SW6qq25eTVaPkwkl4m-U_OH0zDdVqvkNhuxMng) - Do your students need help with positioning on the page? Check out these slides.
-[*More involved do-now for Fixed/Relative/Absolute positioning](https://drive.google.com/openid=1_Ierv0HCjN8GjM7qfoBL3rynkuUfBz7hRDasgCF-bDc)- Do your students need help with positioning on the page? Check out this Do Now|
+* [Additional slides and simple exercises on positioning](https://drive.google.com/open?id=18HWk8SW6qq25eTVaPkwkl4m-U_OH0zDdVqvkNhuxMng) - Do your students need help with positioning on the page? Check out these slides.
+* [More involved do-now for Fixed/Relative/Absolute positioning](https://drive.google.com/openid=1_Ierv0HCjN8GjM7qfoBL3rynkuUfBz7hRDasgCF-bDc)- Do your students need help with positioning on the page? Check out this Do Now|
 * [Guess the wireframe game](http://dedesigntheweb.com/1/index.html#.WAe5CqOZNN0) - Fun wireframing game
-
 * [Pull Requests](https://docs.google.com/presentation/d/159OzEbHSzOu3iIhG6wUDHtAxp15w7mazMn-UlHPCr_A/edit#slide=id.g14ecb9111c_1_0)Supplemental lesson for learning about Github
 
 
