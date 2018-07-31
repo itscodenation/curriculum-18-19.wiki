@@ -18,10 +18,9 @@ If you have created your own project, activity, or lesson, please feel free to s
 
 ## Unit 2: RPS
 
+## Unit 3: Buzzfeed
 
-## Unit 3: Pig Latinizer
-
-## Unit 4: Buzzfeed
+## Unit 4: Playlist
 
 ## Unit 5: Choose your Own Adventure
 
