@@ -1,6 +1,6 @@
 # Welcome to the ScriptEd 18-19 Curriculum Wiki!
 
-The purpose of this Wiki is to allow volunteers who create additional resources to share this information with the entire ScriptEd community.
+The purpose of this Wiki is to allow volunteers who create additional resources to share them with the entire ScriptEd community.
 
 ### How To Use
 * Navigate to your class type using the sidebar on the right
