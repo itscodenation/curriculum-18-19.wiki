@@ -3,5 +3,5 @@
 The purpose of this Wiki is to allow volunteers who create additional resources to share them with the entire ScriptEd community.
 
 ### How To Use
-* Navigate to your class type using the sidebar on the right
+* Navigate to your program level using the sidebar on the right
 * Submit curriculum feedback and suggestions via the link below.
