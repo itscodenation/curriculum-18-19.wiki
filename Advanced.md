@@ -20,7 +20,7 @@ If you have created your own project, activity, or lesson, please feel free to s
 * [Flexbox Froggy](https://flexboxfroggy.com/) - Flexbox Froggy, a game where you help Froggy and friends by writing CSS code!
 * [Flexbox Defense](http://www.flexboxdefense.com/) - Write CSS code to move defense towers into place to attack against enemies!
 * [Flexbox Zombies](https://geddski.teachable.com/p/flexbox-zombies) - A story course in which each section unravels part of the plot, gives you mastery over a new flexbox concept, and presents zombie survival challenges that force you to solidify your new skills like your life depends on it.
-* [Documentation and Debugging Lesson](https://docs.google.com/presentation/d/1WYh4F3e3J3dQaCT00J931spS6xuV0j99c3mfKY2W3wk/edit#slide=id.g1d0118cf2a_0_406) - In this lesson, coders learn how to read the documentation, debug, and explore and use new Bootstrap concepts on their own
+* [Documentation and Debugging Lesson](https://docs.google.com/presentation/d/1WYh4F3e3J3dQaCT00J931spS6xuV0j99c3mfKY2W3wk/edit#slide=id.g1d0118cf2a_0_406) - In this lesson, coders learn how to read the documentation, debug, and explore and use new Bootstrap concepts on their own.
 
 ## Unit 2: RPS
 * [Foundations Input Lesson](https://docs.google.com/presentation/d/1K88zeTj9N0IRMf5URESoO9ycrEjH7QXJtFInUVmvnh0/edit#slide=id.g1d0118cf2a_0_406) -  In this lesson, students use input.val() to build the Instagram comment component.
