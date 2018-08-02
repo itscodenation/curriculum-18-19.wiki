@@ -16,18 +16,24 @@ If you have created your own project, activity, or lesson, please feel free to s
 * [Additional slides and simple exercises on positioning](https://drive.google.com/open?id=18HWk8SW6qq25eTVaPkwkl4m-U_OH0zDdVqvkNhuxMng) - Do your students need help with positioning on the page? Check out these slides.
 * [Pull Requests](https://docs.google.com/presentation/d/159OzEbHSzOu3iIhG6wUDHtAxp15w7mazMn-UlHPCr_A/edit#slide=id.g14ecb9111c_1_0) - A Supplemental lesson for learning about Github
 * [Foundations CSS Project](https://docs.google.com/presentation/d/19UviwTvErCr7RLr2K41hjtagvfpUi84BxbMncyGWY30/edit#slide=id.g25d89d9e23_1_0) - In this project coders use class selectors and class attributes to style an awards website.
-* [Box Model Tool](https://popcode.org/?snapshot=29869828-08e1-443f-9648-8dcf5d88e10d) This Popcode allows students to manipulate each of the box model property and values in real-time and see their effects in how the content appears on the page
-* [Flexbox Froggy](https://flexboxfroggy.com/) Flexbox Froggy, a game where you help Froggy and friends by writing CSS code!
-* [Flexbox Defense](http://www.flexboxdefense.com/) Write CSS code to move defense towers into place to attack against enemies!
-* [Flexbox Zombies](https://geddski.teachable.com/p/flexbox-zombies) A story course in which each section unravels part of the plot, gives you mastery over a new flexbox concept, and presents zombie survival challenges that force you to solidify your new skills like your life depends on it.
+* [Box Model Tool](https://popcode.org/?snapshot=29869828-08e1-443f-9648-8dcf5d88e10d) - This Popcode allows students to manipulate each of the box model property and values in real-time and see their effects in how the content appears on the page
+* [Flexbox Froggy](https://flexboxfroggy.com/) - Flexbox Froggy, a game where you help Froggy and friends by writing CSS code!
+* [Flexbox Defense](http://www.flexboxdefense.com/) - Write CSS code to move defense towers into place to attack against enemies!
+* [Flexbox Zombies](https://geddski.teachable.com/p/flexbox-zombies) - A story course in which each section unravels part of the plot, gives you mastery over a new flexbox concept, and presents zombie survival challenges that force you to solidify your new skills like your life depends on it.
 
 ## Unit 2: RPS
+* [Foundations Input Lesson](https://docs.google.com/presentation/d/1K88zeTj9N0IRMf5URESoO9ycrEjH7QXJtFInUVmvnh0/edit#slide=id.g1d0118cf2a_0_406) -  In this lesson, students use input.val() to build the Instagram comment component.
+* [Foundations Conditional Project](https://docs.google.com/presentation/d/1-pqQgaqHYFHduV4jS1zzSrsC-k_vV1uohnHdR6CA4q0/edit#slide=id.g3d6c1e5ab7_0_0) - In this project, coders use conditional statements to create a character quiz.
 
 ## Unit 3: Buzzfeed
+* [Calculator Project](https://github.com/ScriptEdcurriculum/curriculum2016/tree/master/year1/units/unit10/projects/project2) -  This project asks the students to create a calculator with basic functionality. This project provides the student with a lot of solution code. Students will need only to create functions for each calculator action.
 
 ## Unit 4: Playlist
-
+* [Array and Loop Simple Drills](https://cdn.rawgit.com/megknoll/scripted-array-drills/63b39328/index.html)
+* [Color Changer Project](https://popcode.org/?snapshot=56b32233-6764-4864-af98-d7de38fa1284) - In this project, students loop through an array to display random colors.
+* [Foundations Shopping Cart Lesson](https://docs.google.com/presentation/d/1_I5c2qelCRsds4Lxc6qgVI07gUqo-4KOUBPB8LrdZHg/edit#slide=id.g3e7229ea16_2_0) -  In this project, coders will use forEach loops to iterate over arrays in order to create live shopping carts.
 ## Unit 5: Choose your Own Adventure
+* [Playlist Project w/ Objects](https://github.com/ScriptEdcurriculum/curriculum17-18/blob/master/advanced/units/unit4) -  This an alternate Playlist project that uses objects instead of just arrays.
 
 ## Unit 6: Giphy
 * [API Practice Activity](https://popcode.org/?snapshot=bdbb3e82-d31d-49c8-bb32-4db29a79ccb4) - Great way to practice APIs
