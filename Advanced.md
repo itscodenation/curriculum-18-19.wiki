@@ -4,7 +4,7 @@ If you have created your own project, activity, or lesson, please feel free to s
 ## Launch 
 * [Advanced Course Reference Table](https://docs.google.com/document/d/1SElvLDvtVOoYZJyR5XbCQJWbSTxyChDiQkz7n3c63Go/edit#) - Students should use the reference table as a tool throughout the year.
 ## Unit 0: Review
-* [Intro to C9 Website - very basic steps](https://docs.google.com/document/d/11hSW6a9REO_RBYqpbVD4_dF-zO6uSasPParNJAZizSo/edit?usp=sharing) - Includes slides, Paper copy Do Now, Repo to be forked&cloned, and step-by-step teacher notes, covers commenting in code, HTML, CSS styling, anchor tags, jQuery, linking local pages)
+* [Intro to C9 Website - very basic steps](https://docs.google.com/document/d/11hSW6a9REO_RBYqpbVD4_dF-zO6uSasPParNJAZizSo/edit?usp=sharing) - Includes slides, Paper copy Do Now, Repo to be forked and cloned, and step-by-step teacher notes, covers commenting in code, HTML, CSS styling, anchor tags, jQuery, linking local pages)
 * [Game](http://learngitbranching.js.org/) - Learn Git Branching
 * GitHub [CheatSheet](https://education.github.com/git-cheat-sheet-education.pdf) - Here's a GitHub cheat sheet to make pushing a little easier
 * Git Basic Workflow [Codecademy Lesson](https://www.codecademy.com/learn/learn-git) - Codecademy Git practice
