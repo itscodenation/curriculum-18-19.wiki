@@ -33,7 +33,7 @@ If you have created your own project, activity, or lesson, please feel free to s
 * [Array and Loop Simple Drills](https://cdn.rawgit.com/megknoll/scripted-array-drills/63b39328/index.html)
 * [Color Changer Project](https://popcode.org/?snapshot=56b32233-6764-4864-af98-d7de38fa1284) - In this project, students loop through an array to display random colors.
 * [Foundations Shopping Cart Lesson](https://docs.google.com/presentation/d/1_I5c2qelCRsds4Lxc6qgVI07gUqo-4KOUBPB8LrdZHg/edit#slide=id.g3e7229ea16_2_0) -  In this project, coders will use forEach loops to iterate over arrays in order to create live shopping carts.
-* [Piglatinizer Project](https://github.com/ScriptEdcurriculum/piglatinizer) This project uses loops and arrays to transform an English word to Pig Latin.
+* [Piglatinizer Project](https://github.com/ScriptEdcurriculum/piglatinizer) - This project uses loops and arrays to transform an English word to Pig Latin.
 
 ## Unit 5: Choose your Own Adventure
 * [Playlist Project w/ Objects](https://github.com/ScriptEdcurriculum/curriculum17-18/blob/master/advanced/units/unit4) -  This an alternate Playlist project that uses objects instead of just arrays.
