@@ -9,6 +9,8 @@ If you have created your own project, activity, or lesson, please feel free to s
 * GitHub [CheatSheet](https://education.github.com/git-cheat-sheet-education.pdf) - Here's a GitHub cheat sheet to make pushing a little easier
 * Git Basic Workflow [Codecademy Lesson](https://www.codecademy.com/learn/learn-git) - Codecademy Git practice
 * [How To - Cloud9 Guide](https://docs.google.com/document/d/1PJYML7eRVEh8o-que4wH2qnaZfo86jV6cNyiLQocVQA/edit#)
+* [How To - Repl.it Guide](https://docs.google.com/document/d/1Ti71L8dp_E6UBf44wFJYQVN7A8RDq9saEnuDAXQMRqg/edit)
+
 
 ## Unit 1: Fanpage
 * [Additional slides and simple exercises on positioning](https://drive.google.com/open?id=18HWk8SW6qq25eTVaPkwkl4m-U_OH0zDdVqvkNhuxMng) - Do your students need help with positioning on the page? Check out these slides.
