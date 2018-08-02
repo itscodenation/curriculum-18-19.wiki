@@ -57,7 +57,7 @@ If you have created your own project, activity, or lesson, please feel free to s
 
 * [Vocabulary Posters](https://docs.google.com/presentation/d/1FHC1TpdMaST1Hl8PMpfumRjsu81tduXCK6ukWrTONNo/edit#slide=id.gd8530fa80_2_5) - Great resource to build vocabulary fluency. Print and hang in the classroom or use for flash cards/games. Useful for English Language Learners or visual learners.
 
-* [Interactive jQuery Reference Table](https://popcode.org/?gist=ad90bdd7a31ba4c0c84c1bec0320a95b) - This interactive reference table demonstrates jQuery concepts and is a great way for beginners to see the reference table in action.
+* [Interactive jQuery Reference Table](https://popcode.org/?snapshot=2982d21a-0fbc-4fb9-b2ca-d64cd775e098) - This interactive reference table demonstrates jQuery concepts and is a great way for beginners to see the reference table in action.
 * [In-Class Hackathon](https://docs.google.com/presentation/d/188SbubVsDb0FaDEQjokigsEAJ1Ucb1uVuJEqee819WE/edit#slide=id.gd82302a88_0_0) - In this project the students are given an in-class hackathon in which they will partner up in small groups to create a project over multiple classes.
 * [Commenting](https://docs.google.com/presentation/d/1s7hDP4IZSXYTwa2vAKLHgzXgZW0gDpCPHp6JK3nqczo/edit?usp=sharing) - In this project the students are asked to read and create comments meaningfully for HTML, CSS and JavaScript.
 * [CRUD Operations](../miscLessons/commandLine)- In this project the students are taught how to navigate around their device (or IDE) using command line operations Concepts taught include `rm, mv, ls, pwd, >, mkdir`.
