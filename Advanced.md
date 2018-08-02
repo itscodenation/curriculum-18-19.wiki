@@ -16,7 +16,7 @@ If you have created your own project, activity, or lesson, please feel free to s
 * [Additional slides and simple exercises on positioning](https://drive.google.com/open?id=18HWk8SW6qq25eTVaPkwkl4m-U_OH0zDdVqvkNhuxMng) - Do your students need help with positioning on the page? Check out these slides.
 * [Pull Requests](https://docs.google.com/presentation/d/159OzEbHSzOu3iIhG6wUDHtAxp15w7mazMn-UlHPCr_A/edit#slide=id.g14ecb9111c_1_0) - A Supplemental lesson for learning about Github
 * [Foundations CSS Project](https://docs.google.com/presentation/d/19UviwTvErCr7RLr2K41hjtagvfpUi84BxbMncyGWY30/edit#slide=id.g25d89d9e23_1_0) - In this project coders use class selectors and class attributes to style an awards website.
-* [Box Model Tool](https://popcode.org/?snapshot=29869828-08e1-443f-9648-8dcf5d88e10d) - This Popcode allows students to manipulate each of the box model property and values in real-time and see their effects in how the content appears on the page
+* [Box Model Tool](https://popcode.org/?snapshot=29869828-08e1-443f-9648-8dcf5d88e10d) - This Popcode allows students to manipulate each of the box model properties and values in real-time and see their effects on how the content appears on the page
 * [Flexbox Froggy](https://flexboxfroggy.com/) - Flexbox Froggy, a game where you help Froggy and friends by writing CSS code!
 * [Flexbox Defense](http://www.flexboxdefense.com/) - Write CSS code to move defense towers into place to attack against enemies!
 * [Flexbox Zombies](https://geddski.teachable.com/p/flexbox-zombies) - A story course in which each section unravels part of the plot, gives you mastery over a new flexbox concept, and presents zombie survival challenges that force you to solidify your new skills like your life depends on it.
