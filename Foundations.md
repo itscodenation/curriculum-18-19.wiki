@@ -30,12 +30,13 @@ Foundations
 * [Introduction to Keydown](https://cdn.rawgit.com/jwang1919/a4336cab4f265193be02810734e9cfe9/raw/2718f499deb868f2443589648a8256ac3d7b78f5/index.html) This site lists several exercises and drills about the keydown event. It uses a combination of keydown and conditional statements to make a login page, a dog comparing site and an etch a sketch toy.
 ## For Loops
 _If your class has time and capacity_, consider teaching for loops with these lessons: 
-* [Intro to For Loop](https://docs.google.com/presentation/d/1aClL7wSwS-5dexlvq2SOKJCsJpsxGhzYgoHbNUt_38s/edit?usp=sharing)
-* [For Loops with Arrays](https://docs.google.com/presentation/d/147FzelCxor6G3nCaNT9RwX6CbjLxFfFarsniI85WuQM/edit?usp=sharing). 
+* [Intro to For Loop](https://docs.google.com/presentation/d/1aClL7wSwS-5dexlvq2SOKJCsJpsxGhzYgoHbNUt_38s/edit?usp=sharing) Construct a for loop.
+* [For Loops with Arrays](https://docs.google.com/presentation/d/147FzelCxor6G3nCaNT9RwX6CbjLxFfFarsniI85WuQM/edit?usp=sharing). Use a for loop over an array.
+
 And these additional activities and projects: 
-* [Random Cell Colors](https://popcode.org/?snapshot=958ca87a-7726-4316-b0f7-178e8fff08f9)Loop in jQuery, random numbers, and setInterval.
+* [Random Cell Colors](https://popcode.org/?snapshot=958ca87a-7726-4316-b0f7-178e8fff08f9) Loop in jQuery, random numbers, and setInterval.
 * [Turtle Fractal Art](https://github.com/ScriptEdcurriculum/curriculum2016/tree/master/year1/units/unit13/projects/project1) This project asks the students to visit tiny turtle for the last time. They will be creating fractal art using for loops that direct the turtle.
-* [Gallery Project Slides](https://docs.google.com/presentation/d/1xSVrRVEh3eX1q7c29e7i-1VFPbOZPtWuKV3sTwnmFNM/edit#slide=id.g1d0118cf2a_0_406)
+* [Gallery Project Slides](https://docs.google.com/presentation/d/1xSVrRVEh3eX1q7c29e7i-1VFPbOZPtWuKV3sTwnmFNM/edit#slide=id.g1d0118cf2a_0_406) Create an image gallery using for loops to iterate over arrays.
 * [Color Changer Project](https://gist.github.com/Bijesse/2bd1a0e863835921e4baedd2ab4ff8ee). A project that uses jQuery and an array to change the background color of a webpage.
 ## End-of-Year Unit and Review
 * [jQuery Review Project](https://github.com/MichaelOppong/jQuery-Review-Project.git): A review of units 1-8 with a healthy dose of jQuery click event handling and show/hide functionality
