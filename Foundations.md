@@ -1,25 +1,71 @@
 Foundations
 
 ## Unit 0: Routines
+* [Tic, Tac, Toe and Mo'](https://popcode.org/?snapshot=d90054ed-924c-4b02-aedd-ecb1edfbcdaf) Volunteers can use this for the lesson 00.3 Teambuilding, splitting the class into 3 teams and having them answer questions from week 1.
 
 ## Unit 1: HTML
+* [Team Building Activities](https://docs.google.com/document/d/1NuY9Fcipkr4JSiwShOp7SZCj3JR-VGaXVLEG9mPKPGg/edit?usp=sharing)
+* [HTML Madlibs](https://popcode.org/?gist=d80474fba512f1125127ace3120834ae) This activity give students a chance to practice filling in <p> and then creates a fun story.
 
 ## Unit 2: CSS
+* [Simpson CSS project for Extra Practice](https://docs.google.com/presentation/d/1qW1aBLYlE6iJeokh6R5_eqLr5i0pIzWJhKuZzMOkHHw/edit#slide=id.g12ee5b58a7_0_5) Students will use CSS to build a Facebook page for Simpsons characters.
+* [Google Fonts](https://github.com/ScriptEdcurriculum/curriculum2016/blob/master/year1/units/unit2/google-fonts-activity.md) This repository teaches students how to use add Google Fonts to their page.
+* [CSS Poetry Activity](https://popcode.org/?gist=625332ea165a4d9fdf29f1e1cb638cd2) Extension lesson to practice CSS Properties.
+* Check out these webpages, [CSS Zen Garden:](https://www.csszengarden.com), all with the same HTML but stylized with CSS to be so different! Then [Sumbit your own!](http://www.mezzoblue.com/zengarden/submit/).
 
 ## Unit 3: HTML Attributes
+* [Tech Giants](https://popcode.org/?snapshot=f0ad1654-c1e5-406f-807b-16e291be2738) Students will use classes and IDs to sort tech giants by color.
+* [HTML/CSS Jeopardy Review Game](playfactile.com/scriptedlyons): [Corresponding Google Form](https://docs.google.com/forms/d/e/1FAIpQLSeFo8Z2IfkdwFU9yHmKvG0RStrVUpXR0wBsxYaEPkJmK5AZjQ/viewform) so all students had to pay attention and fill out to get class credit. Sometimes when you play review games you tend to see only a few students actively trying.  This is a creative way to get 100% participation. Note: Random for $500 has a question about volunteers. Please edit.
+* [Class Selectors Practice](https://docs.google.com/presentation/d/11yorBq3hAdjdpYTHZKrJ3v48AnP_ZgW4Xx6x9kPwTP4/edit?usp=sharing)
 
 ## Unit 4:  Layout
+* [Box Model Tool](https://popcode.org/?snapshot=29869828-08e1-443f-9648-8dcf5d88e10d) This Popcode allows students to manipulate each of the box model property and values in real-time and see their effects in how the content appears on the page
+* [Box Model Lesson 2](https://docs.google.com/presentation/d/14XyZZQKa_j6e2NQTyd3vYLzAh6wrANohWPsx-AL3YM0/edit#slide=id.g1f7d30a700_0_0) This lesson gives students another chance to work through the box model.
+* [Flexbox Froggy](https://flexboxfroggy.com/) Flexbox Froggy, a game where you help Froggy and friends by writing CSS code!
+* [Flexbox Defense](http://www.flexboxdefense.com/) Write CSS code to move defense towers into place to attack against enemies!
+* [Flexbox Zombies](https://geddski.teachable.com/p/flexbox-zombies) A story course in which each section unravels part of the plot, gives you mastery over a new flexbox concept, and presents zombie survival challenges that force you to solidify your new skills like your life depends on it.
+* [CSS Zen Garden](https://github.com/ScriptEdcurriculum/curriculum2016/tree/master/year1/units/unit4/projects/project2) This project asks the students to work in pairs to compete in the online design competition called CSS Zen Garden. Students will style HTML to make creative websites.
+* [Animated Flexbox Playground](https://codepen.io/osublake/full/dMLQJr?utm_source=frontendfocus&utm_medium=email) This playground gives students the opportunity to practice using different Flexbox properties. Have students try the different property and value combinations in this [popcode environment](https://popcode.org/?snapshot=eeb04353-e94d-4ed7-9c00-946f1cfed4fc).
 
 ## Unit 5: jQuery
+* [jQuery Whack-A-Mole](https://popcode.org/?snapshot=9851a89e-12ee-43a6-86dd-07d8dfb7d0d0)This activity asks the students use .hide() and .show() to create an interactive whack-a-mole game.
+* [Interactive jQuery Reference Table](https://popcode.org/?gist=ad90bdd7a31ba4c0c84c1bec0320a95b) This interactive reference table demonstrates jQuery concepts and is a great way for beginners to see the reference table in action.
+* [jQuery Shopping Page exercise](https://docs.google.com/presentation/d/1MvGB-zKLNpacOVwlU1URWbS6K_6buSvUW1__e_0Floc/edit#slide=id.g12ee5b58a7_0_5) Students use jQuery to create their own online shop
+* [Simpson jQuery project for Extra Practice](https://docs.google.com/presentation/d/1Sb_NK1P2NxphWXwc3glcTY0f6Ee0O_gOfnGBgcMvk9k/edit#slide=id.g193894fb05_0_58) Students will add functunality to their previosuly designed Simpsons webpage.
+* [Angry Birds Mini-jQuery Project](https://popcode.org/?gist=9733eb74379188b0a8ebf968f29337a9)
+In this project, students will use only JQuery to manipulate the page.
+* [jQuery Button Game w/ lesson slides](https://docs.google.com/presentation/d/1CqWPYkYURA_7NAHj_7Oy-02ipjZcGXGFuLaEBfth_2g/edit?usp=sharing) Students will create a fun logic game.
+Students play a brain teaser game, then use jQuery to add new game components. 
+* [Streetfighter Ryu](https://popcode.org/?snapshot=8ce0f905-a3c9-4fbc-a7e8-77843e038557) Students use jQuery event handlers to build a simple streetfighter game! Click [here](http://isvictorious.github.io/jquery-streetfighter/) for demo.
+* [Mario Mini Jquery Review](https://popcode.org/?gist=7197dab2ba1b7d3e29d3b20fea8e87b7)Students use jQuery to build a simple Mario game.
+Solution code is [Here](https://popcode.org/?gist=5de3dc4528f690c220c7ab30d1871fc9)
+* [Pun-A-Thon](https://github.com/ScriptEdcurriculum/curriculum2016/tree/master/year1/units/unit5/projects/project1)This activity asks the students to complete a project that is unfinished using jQuery events.
+* [jQuery Fun House](https://github.com/ScriptEdcurriculum/curriculum2016/tree/master/year1/units/unit5/projects/project2)This activity asks the students to complete a project that is unfinished using jQuery events. Students will need to understand how to use .val() to complete this project.
+* [Simple jQuery Review](https://popcode.org/?gist=841514bbb3b01cf8901cfa839fdb5dbf) - A simple Popcode activity to review jQuery
 
 ## Unit 6: Variables
+* [Kim and Kayne MadLibs](https://gist.github.com/Bijesse/fc6d7f083812193edde5ac3f9865d11a) Lots of jQuery. Uses variables to store parts of speech
+* [jQuery Chat App](https://docs.google.com/presentation/d/18FW4QA7NVAMQOajZZY3HTKWc_uxRyzHpUIAseL50mvg/edit#slide=id.g14ecb9111c_1_0) Students will review jQuery, .val(), and create a chat app. 
+* [Input, values and events](https://popcode.org/?gist=784f790aa8c5c269cd23fa030b44c61c)
+more advanced do-now with step-by-step in code
+* [Simple working examples of input, values and events](https://popcode.org/?gist=841514bbb3b01cf8901cfa839fdb5dbf)
 
 ## Unit 7: Conditionals
+* [If/Else Code Modification Practice](https://popcode.org/?gist=a9c3336d96e106394037e522ecc41fa0) (scaffolds approach used in Hi/Lo project)
+* [User/password login and greeting](http://jsbin.com/turazo/edit?html,js,output); working example [here](http://output.jsbin.com/yagetay)
+* [The Login Page](https://popcode.org/?gist=447996f8c8c6f24e9b1144ff6be1be34) Want to make your own Login page? Check this out! [Demo](https://popcode.org/?snapshot=4865856b-4e6a-48ce-b11c-c8bcd3ed6974);
+* [Password Guesser](https://github.com/ScriptEdcurriculum/curriculum2016/tree/master/year1/units/unit9/projects/project1) This project has the students combine their knowledge of variables, strings, and conditionals with previously learned skills to create a word guessing game.
+* [Vending Machine Project](https://docs.google.com/presentation/d/1N0r4FY5V_f8-tNTtJRKbQBG05O4g8QfmdVtZHEoTCPY/edit?usp=sharing) Create an interactive webpage using different conditional statements.
 
 ## Unit 8: Arrays and Loops
 
 
 ## Unit 9: Functions
+* [CodeCombat](https://codecombat.com/) A fun game that introduces players to a lot of Javascript concepts, such as functions, variables, loops, conditionals, etc.
+* [City Skyline](https://docs.google.com/presentation/d/1gzZ9j9SQBEC_m_Dj-8xu0BILFad5CTsok9wzL1m1Otk/edit#slide=id.g24c55dbec3_0_97) - Alternate Unit 6 Project
+* [Calculator](https://github.com/ScriptEdcurriculum/curriculum2016/tree/master/year1/units/unit10/projects/project2) This project asks the students to create a calculator with basic functionality. This project provides the student with a lot of solution code. Students will need only to create functions for each calculator action.
+* [Functions Jeopardy](https://www.playfactile.com/wchsjanuary2018) This jeopardy game allows students to review JavaScript concepts such as Functions, Variables, Inputs, and Operators). It also includes a [PDF](https://drive.google.com/open?id=1cx8qh75KuI9ba8L9QuFYO3-EeLwCuwBR) for volunteers to review with all the jeopardy questions.
+* [Variable Scope Exercises](https://cdn.rawgit.com/jwang1919/11ca3cb16d0c9bbbf86f7ce86fde0e08/raw/8c63af872cc511ae49542f26e2c4543a39bb7fd5/index.html) Four exercises detailing the pros and cons of globally and locally scoped variables.
 
 ## Unit 10/Extension: Animations and Collisions
 * [Mario Game](https://popcode.org/?gist=ca2437d274496930e6d2ed927f17e8b7) Use keydown events to make the character move right and left and to react to a collision with another character (students will have to add in another character to the game board). Extra challenges would include: using a keydown event to make Mario jump, add a counter and have it increase by 1 every time Mario jumps, make the coin disappear when Mario jumps up and reappear when he lands.
