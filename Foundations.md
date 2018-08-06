@@ -18,6 +18,9 @@ Foundations
 
 ## Unit 8: Arrays and Loops
 
+_If your class has time and capacity, consider teaching for loops_ with these lessons [Intro to For Loop](https://docs.google.com/presentation/d/1aClL7wSwS-5dexlvq2SOKJCsJpsxGhzYgoHbNUt_38s/edit?usp=sharing) Construct a for loop.
+[For Loops with Arrays](https://docs.google.com/presentation/d/147FzelCxor6G3nCaNT9RwX6CbjLxFfFarsniI85WuQM/edit?usp=sharing) Use a for loop over an array. [Random Cell Colors](https://popcode.org/?snapshot=958ca87a-7726-4316-b0f7-178e8fff08f9)
+[**Project**](https://docs.google.com/presentation/d/1xSVrRVEh3eX1q7c29e7i-1VFPbOZPtWuKV3sTwnmFNM/edit#slide=id.g1d0118cf2a_0_406)|45x3|Create a webpage that uses for loops to iterate over an array.[Color Changer Project](https://gist.github.com/Bijesse/2bd1a0e863835921e4baedd2ab4ff8ee)
 ## Unit 9: Functions
 
 ## Unit 10/Extension: Animations and Collisions
