@@ -40,6 +40,7 @@ And these additional activities and projects:
 * [Color Changer Project](https://gist.github.com/Bijesse/2bd1a0e863835921e4baedd2ab4ff8ee). A project that uses jQuery and an array to change the background color of a webpage.
 ## End-of-Year Unit and Review
 * [jQuery Review Project](https://github.com/MichaelOppong/jQuery-Review-Project.git): A review of units 1-8 with a healthy dose of jQuery click event handling and show/hide functionality
+* [Spiral Review](https://docs.google.com/presentation/d/1fyO0wIhEp7HEjE9jpQuo2ITHv1UwxKjwnZJ2iE044_4/edit?usp=sharing)
 ## Non-internet Activities
 * [Coding Race Activity](https://docs.google.com/document/d/1OAFZ5bHCTOdDEfPaigZgAlOgh43fwMUOpjY3p6tj5Z8/edit) A team-based debugging activity with several rounds and an answer key. 
 * [Vocabulary Posters](https://docs.google.com/presentation/d/1FHC1TpdMaST1Hl8PMpfumRjsu81tduXCK6ukWrTONNo/edit#slide=id.gd8530fa80_2_5) Great resource to build vocabulary fluency. Print and hang in the classroom or use for flash cards/games. Useful for English Language Learners or visual learners.
@@ -51,8 +52,7 @@ And these additional activities and projects:
 * [Flexbox Zombies](https://geddski.teachable.com/p/flexbox-zombies) A story course in which each section unravels part of the plot, gives you mastery over a new flexbox concept, and presents zombie survival challenges that force you to solidify your new skills like your life depends on it.
 * [Flexbox Defense](http://www.flexboxdefense.com/) Write CSS code to move defense towers into place to attack against enemies!
 ## Other
-* [Spiral Review](https://docs.google.com/presentation/d/1fyO0wIhEp7HEjE9jpQuo2ITHv1UwxKjwnZJ2iE044_4/edit?usp=sharing)
-* [ Random Student Generator](https://studentpicker.herokuapp.com/index.html)
+* [ Random Student Generator](https://studentpicker.herokuapp.com/index.html) Use this tool to select a student at random to call on or have participate in class.
 * For classes that use Chromebooks and can't access Developer Tools, use this [Javascript Console](https://repl.it/languages/javascript)
 * [Field Trip (Pre and Post)](https://docs.google.com/presentation/d/1FboqRPul2SI5qQ9Yt6nwNmkpOz1LCPlXWK1Tw6bJ2xY/edit?usp=sharing) Use these 10-15 minute activities before and after your field trip to make sure students are prepared for the trip and leave a good impression.
 * [Googling 101](https://github.com/ScriptEdcurriculum/curriculum2016/tree/master/miscLessons/googling101) In this one-day activity, the students will be taught how to optimize their search engine skills.
