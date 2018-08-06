@@ -29,10 +29,10 @@ Foundations
 * [setInterval Lesson](https://docs.google.com/presentation/d/1jWm8e4xggJsYvT_WWwmZa-nqSEJCvH63QGrmsy04h1s/edit#slide=id.gc63b2358e_0_0) Coders will use setInterval to periodically execute functions
 
 ## For Loops
-_If your class has time and capacity, consider teaching for loops_ with these lessons: 
+_If your class has time and capacity_, consider teaching for loops with these lessons: 
 * [Intro to For Loop](https://docs.google.com/presentation/d/1aClL7wSwS-5dexlvq2SOKJCsJpsxGhzYgoHbNUt_38s/edit?usp=sharing)
 * [For Loops with Arrays](https://docs.google.com/presentation/d/147FzelCxor6G3nCaNT9RwX6CbjLxFfFarsniI85WuQM/edit?usp=sharing). 
-* With these additional activities and projects: 
+And these additional activities and projects: 
 * [Random Cell Colors](https://popcode.org/?snapshot=958ca87a-7726-4316-b0f7-178e8fff08f9)
 * [Gallery Project Slides](https://docs.google.com/presentation/d/1xSVrRVEh3eX1q7c29e7i-1VFPbOZPtWuKV3sTwnmFNM/edit#slide=id.g1d0118cf2a_0_406)
 * [Color Changer Project](https://gist.github.com/Bijesse/2bd1a0e863835921e4baedd2ab4ff8ee).
