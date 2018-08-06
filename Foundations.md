@@ -18,7 +18,7 @@ Foundations
 
 ## Unit 8: Arrays and Loops
 
-_If your class has time and capacity, consider teaching for loops_ with these lessons: [Intro to For Loop](https://docs.google.com/presentation/d/1aClL7wSwS-5dexlvq2SOKJCsJpsxGhzYgoHbNUt_38s/edit?usp=sharing), [For Loops with Arrays](https://docs.google.com/presentation/d/147FzelCxor6G3nCaNT9RwX6CbjLxFfFarsniI85WuQM/edit?usp=sharing). With some additional activities: [Random Cell Colors](https://popcode.org/?snapshot=958ca87a-7726-4316-b0f7-178e8fff08f9), and [Gallery Project SLides] (https://docs.google.com/presentation/d/1xSVrRVEh3eX1q7c29e7i-1VFPbOZPtWuKV3sTwnmFNM/edit#slide=id.g1d0118cf2a_0_406)Create a webpage that uses for loops to iterate over an array, or [Color Changer Project](https://gist.github.com/Bijesse/2bd1a0e863835921e4baedd2ab4ff8ee).
+
 ## Unit 9: Functions
 
 ## Unit 10/Extension: Animations and Collisions
@@ -27,6 +27,9 @@ _If your class has time and capacity, consider teaching for loops_ with these le
 * [The Flying Bird](https://popcode.org/?gist=39b45639dec9f70c4f82c751bff6a82a) The code here uses art from a popular mobile game. When the bird is clicked, the bird will flap its' wings. [Solution](https://popcode.org/?snapshot=d25b18a6-c138-4ae4-a7d3-8cab407cb3a6) 
 * [The Flying Bird 2](https://popcode.org/?gist=a6f4b9bfd0b42b494346ff15abb43ab6) This takes Flying Bird to the next level. [Solution](https://popcode.org/?snapshot=c4be32bd-266f-455b-a1a8-38137807a82f)
 * [setInterval Lesson](https://docs.google.com/presentation/d/1jWm8e4xggJsYvT_WWwmZa-nqSEJCvH63QGrmsy04h1s/edit#slide=id.gc63b2358e_0_0) Coders will use setInterval to periodically execute functions
+
+## For Loops
+_If your class has time and capacity, consider teaching for loops_ with these lessons: [Intro to For Loop](https://docs.google.com/presentation/d/1aClL7wSwS-5dexlvq2SOKJCsJpsxGhzYgoHbNUt_38s/edit?usp=sharing), [For Loops with Arrays](https://docs.google.com/presentation/d/147FzelCxor6G3nCaNT9RwX6CbjLxFfFarsniI85WuQM/edit?usp=sharing). With some additional activities: [Random Cell Colors](https://popcode.org/?snapshot=958ca87a-7726-4316-b0f7-178e8fff08f9), and [Gallery Project Slides](https://docs.google.com/presentation/d/1xSVrRVEh3eX1q7c29e7i-1VFPbOZPtWuKV3sTwnmFNM/edit#slide=id.g1d0118cf2a_0_406) or [Color Changer Project](https://gist.github.com/Bijesse/2bd1a0e863835921e4baedd2ab4ff8ee).
 ## End-of-Year Unit and Review
 * [jQuery Review Project](https://github.com/MichaelOppong/jQuery-Review-Project.git): A review of units 1-8 with a healthy dose of jQuery click event handling and show/hide functionality
 ## Non-internet Activities
