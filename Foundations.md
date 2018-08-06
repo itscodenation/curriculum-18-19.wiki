@@ -43,6 +43,12 @@ Solution code is [Here](https://popcode.org/?gist=5de3dc4528f690c220c7ab30d1871f
 * [jQuery Fun House](https://github.com/ScriptEdcurriculum/curriculum2016/tree/master/year1/units/unit5/projects/project2)This activity asks the students to complete a project that is unfinished using jQuery events. Students will need to understand how to use .val() to complete this project.
 * [Simple jQuery Review](https://popcode.org/?gist=841514bbb3b01cf8901cfa839fdb5dbf) - A simple Popcode activity to review jQuery
 
+## Mid-Year Review
+* [Jeopardy](https://docs.google.com/presentation/d/1R3-7fGxamtDVgjeS7oxjGUrwRMk6weSa6pEczrAJXY8/edit#slide=id.g1d0118cf2a_0_406): A review of units 1-5
+* [School Website Rebuild](https://github.com/ScriptEdcurriculum/curriculum2016/tree/master/year1/units/unitReview/topics/topic3): Students will use their knowledge thus far to build their school's website.
+* [Foundations Comprehensive Review](https://docs.google.com/presentation/d/1nmt2TUydnW8RBDlbXtWZ8IvXGNkvLoYJ6XptXshDn_o/edit?copiedFromTrash#slide=id.g2a0a195710_0_5), [Guided Notes](https://drive.google.com/open?id=1-KnaVp9mqT7e8Js3YIXa0ctCc8BZiufmjbzlOd4CdcA)
+* [Foundations Review 2](https://docs.google.com/presentation/d/1fadeM8qogFHBPBLIF0Z8_9JOLCug_pEJ22ChM1bbKGs/edit#slide=id.g2a89c85d43_0_86)
+
 ## Unit 6: Variables
 * [Kim and Kayne MadLibs](https://gist.github.com/Bijesse/fc6d7f083812193edde5ac3f9865d11a) Lots of jQuery. Uses variables to store parts of speech
 * [jQuery Chat App](https://docs.google.com/presentation/d/18FW4QA7NVAMQOajZZY3HTKWc_uxRyzHpUIAseL50mvg/edit#slide=id.g14ecb9111c_1_0) Students will review jQuery, .val(), and create a chat app. 
@@ -58,7 +64,12 @@ more advanced do-now with step-by-step in code
 * [Vending Machine Project](https://docs.google.com/presentation/d/1N0r4FY5V_f8-tNTtJRKbQBG05O4g8QfmdVtZHEoTCPY/edit?usp=sharing) Create an interactive webpage using different conditional statements.
 
 ## Unit 8: Arrays and Loops
-
+* [Simple drills](https://cdn.rawgit.com/megknoll/scripted-array-drills/63b39328/index.html) - Array is provided, students write the loops to display them (Billboard Hot 100, 100 tallest mountains, 50 states, class grades): 
+* [Random Cell Colors - ](https://popcode.org/?snapshot=958ca87a-7726-4316-b0f7-178e8fff08f9)
+Loop in jQuery, random numbers, and setInterval
+* [Color Changer Project](https://gist.github.com/Bijesse/2bd1a0e863835921e4baedd2ab4ff8ee) A project that uses jQuery and an array to change the background color of a webpage.
+* [Array Exercises Using Qunit](https://popcode.org/?gist=113ed5522ad673d8db82b046c4bc7b52)
+* [Magic 8 Ball Project](https://drive.google.com/open?id=1JveoGg_qnK-4ikf9flg8As1irBhIqTtF_0vKj-IP4ns) Coders will use arrays to create a Magic 8 ball app.
 
 ## Unit 9: Functions
 * [CodeCombat](https://codecombat.com/) A fun game that introduces players to a lot of Javascript concepts, such as functions, variables, loops, conditionals, etc.
@@ -84,7 +95,8 @@ And these additional activities and projects:
 * [Turtle Fractal Art](https://github.com/ScriptEdcurriculum/curriculum2016/tree/master/year1/units/unit13/projects/project1) This project asks the students to visit tiny turtle for the last time. They will be creating fractal art using for loops that direct the turtle.
 * [Gallery Project Slides](https://docs.google.com/presentation/d/1xSVrRVEh3eX1q7c29e7i-1VFPbOZPtWuKV3sTwnmFNM/edit#slide=id.g1d0118cf2a_0_406) Create an image gallery using for loops to iterate over arrays.
 * [Color Changer Project](https://gist.github.com/Bijesse/2bd1a0e863835921e4baedd2ab4ff8ee). A project that uses jQuery and an array to change the background color of a webpage.
-## End-of-Year Unit and Review
+
+## End-of-Year Review
 * [jQuery Review Project](https://github.com/MichaelOppong/jQuery-Review-Project.git): A review of units 1-8 with a healthy dose of jQuery click event handling and show/hide functionality
 * [Spiral Review](https://docs.google.com/presentation/d/1fyO0wIhEp7HEjE9jpQuo2ITHv1UwxKjwnZJ2iE044_4/edit?usp=sharing)
 ## Non-internet Activities
