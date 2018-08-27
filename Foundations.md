@@ -1,4 +1,5 @@
-Foundations
+## Launch 
+* [Foundations Course Reference Table](https://docs.google.com/document/d/1JAcMfRrQzeYnj2_LKmBFlvyu6KAQLpEw0RvQKkbopjk/preview) - Students should use the reference table as a tool throughout the year.
 
 ## Unit 0: Routines
 * [Tic, Tac, Toe and Mo'](https://popcode.org/?snapshot=d90054ed-924c-4b02-aedd-ecb1edfbcdaf) Volunteers can use this for the lesson 00.3 Teambuilding, splitting the class into 3 teams and having them answer questions from week 1.
