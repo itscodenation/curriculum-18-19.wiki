@@ -56,6 +56,8 @@ Solution code is [Here](https://popcode.org/?gist=5de3dc4528f690c220c7ab30d1871f
 * [Input, values and events](https://popcode.org/?gist=784f790aa8c5c269cd23fa030b44c61c)
 more advanced do-now with step-by-step in code
 * [Simple working examples of input, values and events](https://popcode.org/?gist=841514bbb3b01cf8901cfa839fdb5dbf)
+* [Carlton Packing List](https://popcode.org/?snapshot=2fe48482-4574-400e-9645-0ac7cecf88af) Use jQuery, Variables, String Concatenation, and .val() to help Carlton build a packing list.
+
 
 ## Unit 7: Conditionals
 * [If/Else Code Modification Practice](https://popcode.org/?gist=a9c3336d96e106394037e522ecc41fa0) (scaffolds approach used in Hi/Lo project)
