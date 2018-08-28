@@ -26,6 +26,7 @@ If you have created your own project, activity, or lesson, please feel free to s
 ## Unit 2: RPS
 * [Foundations Input Lesson](https://docs.google.com/presentation/d/1K88zeTj9N0IRMf5URESoO9ycrEjH7QXJtFInUVmvnh0/edit#slide=id.g1d0118cf2a_0_406) -  In this lesson, students use input.val() to build the Instagram comment component.
 * [Foundations Conditional Project](https://docs.google.com/presentation/d/1-pqQgaqHYFHduV4jS1zzSrsC-k_vV1uohnHdR6CA4q0/edit#slide=id.g3d6c1e5ab7_0_0) - In this project, coders use conditional statements to create a character quiz.
+* [Carlton Packing List](https://popcode.org/?snapshot=2fe48482-4574-400e-9645-0ac7cecf88af) Use Variables, String Concatenation, and .val() to help Carlton build a packing list.
 
 ## Unit 3: Buzzfeed
 * [Calculator Project](https://github.com/ScriptEdcurriculum/curriculum2016/tree/master/year1/units/unit10/projects/project2) -  This project asks the students to create a calculator with basic functionality. This project provides the student with a lot of solution code. Students will need only to create functions for each calculator action.
