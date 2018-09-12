@@ -13,6 +13,7 @@
 * [Google Fonts](https://github.com/ScriptEdcurriculum/curriculum2016/blob/master/year1/units/unit2/google-fonts-activity.md) This repository teaches students how to use add Google Fonts to their page.
 * [CSS Poetry Activity](https://popcode.org/?gist=625332ea165a4d9fdf29f1e1cb638cd2) Extension lesson to practice CSS Properties.
 * Check out these webpages, [CSS Zen Garden:](https://www.csszengarden.com), all with the same HTML but stylized with CSS to be so different! Then [Sumbit your own!](http://www.mezzoblue.com/zengarden/submit/).
+* [Reference Table Scavenger Hunt (https://docs.google.com/presentation/d/1PYuxRVknyClXZLpkNW2V6nS6KYrHIq08HSfyjretAO0/edit#slide=id.g3e6ac47381_1_0) This is an optional extension activity that can be used if students are not utilizing the Reference Table.
 
 ## Unit 3: HTML Attributes
 * [Tech Giants](https://popcode.org/?snapshot=f0ad1654-c1e5-406f-807b-16e291be2738) Students will use classes and IDs to sort tech giants by color.
