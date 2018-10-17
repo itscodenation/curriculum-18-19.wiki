@@ -14,6 +14,7 @@
 * [CSS Poetry Activity](https://popcode.org/?gist=625332ea165a4d9fdf29f1e1cb638cd2) Extension lesson to practice CSS Properties.
 * Check out these webpages, [CSS Zen Garden:](https://www.csszengarden.com), all with the same HTML but stylized with CSS to be so different! Then [Sumbit your own!](http://www.mezzoblue.com/zengarden/submit/).
 * [Reference Table Scavenger Hunt](https://docs.google.com/presentation/d/1PYuxRVknyClXZLpkNW2V6nS6KYrHIq08HSfyjretAO0/edit#slide=id.g3e6ac47381_1_0) This is an optional extension activity that can be used if students are not utilizing the Reference Table.
+* [HTML and CSS review Kahoot!](https://play.kahoot.it/#/k/0c61d6c8-eb01-4205-a59c-02e9e2528a45)
 
 ## Unit 3: HTML Attributes
 * [Tech Giants](https://popcode.org/?snapshot=f0ad1654-c1e5-406f-807b-16e291be2738) Students will use classes and IDs to sort tech giants by color.
