@@ -117,6 +117,7 @@ And these additional activities and projects:
 * [Flexbox Zombies](https://geddski.teachable.com/p/flexbox-zombies) A story course in which each section unravels part of the plot, gives you mastery over a new flexbox concept, and presents zombie survival challenges that force you to solidify your new skills like your life depends on it.
 * [Flexbox Defense](http://www.flexboxdefense.com/) Write CSS code to move defense towers into place to attack against enemies!
 ## Other
+* [Student Commitment Slides]( https://docs.google.com/presentation/d/15wMJugdHI0ErqdFXxmtaKvRDAu_xtI3rCjIoY9DaulE/edit#slide=id.g1177132f21_0_0) Are you having a slump and struggling to get students motivated and excited to come to class? These slides may help.
 * [ Random Student Generator](https://studentpicker.herokuapp.com/index.html) Use this tool to select a student at random to call on or have participate in class.
 * For classes that use Chromebooks and can't access Developer Tools, use this [Javascript Console](https://repl.it/languages/javascript)
 * [Field Trip (Pre and Post)](https://docs.google.com/presentation/d/1FboqRPul2SI5qQ9Yt6nwNmkpOz1LCPlXWK1Tw6bJ2xY/edit?usp=sharing) Use these 10-15 minute activities before and after your field trip to make sure students are prepared for the trip and leave a good impression.
