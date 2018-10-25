@@ -28,7 +28,7 @@ If you have created your own project, activity, or lesson, please feel free to s
 * [Foundations Conditional Project](https://docs.google.com/presentation/d/1-pqQgaqHYFHduV4jS1zzSrsC-k_vV1uohnHdR6CA4q0/edit#slide=id.g3d6c1e5ab7_0_0) - In this project, coders use conditional statements to create a character quiz.
 * [Carlton Packing List](https://popcode.org/?snapshot=2fe48482-4574-400e-9645-0ac7cecf88af) Use Variables, String Concatenation, and .val() to help Carlton build a packing list.
 * [Alternate RPS: Crack the Safe Project](https://github.com/juliapohlmann/crackthesafe) In this unit, coders will create a game to simulate guessing a safe's code. The game will generate a safe code consisting of 4 digits. The user will then enter 4 digits to try and guess the code. The game will then tell the user how many numbers entered are the right number in the correct place and how many numbers were a number that is in the code, but not in the correct place. The user will then try different combinations until they are alerted that they won. To create this project, coders will use jQuery to take user input and display data, the Math Library to generate a random choice, and conditionals to determine the winner.
-
+* [2.2 Kahoot](https://create.kahoot.it/details/02-2-scripted-salesforce-adv-class/5c93cb9e-013a-4da0-ae81-0d002db20d74) - Variable Practice
 ## Unit 3: Buzzfeed
 * [Calculator Project](https://github.com/ScriptEdcurriculum/curriculum2016/tree/master/year1/units/unit10/projects/project2) -  This project asks the students to create a calculator with basic functionality. This project provides the student with a lot of solution code. Students will need only to create functions for each calculator action.
 
