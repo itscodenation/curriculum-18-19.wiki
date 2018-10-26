@@ -106,7 +106,11 @@ And these additional activities and projects:
 ## End-of-Year Review
 * [jQuery Review Project](https://github.com/MichaelOppong/jQuery-Review-Project.git): A review of units 1-8 with a healthy dose of jQuery click event handling and show/hide functionality
 * [Spiral Review](https://docs.google.com/presentation/d/1fyO0wIhEp7HEjE9jpQuo2ITHv1UwxKjwnZJ2iE044_4/edit?usp=sharing)
+* [End of Year Foundations Review](https://docs.google.com/document/d/1B0FTdj-js3qGm3lDWIHMBsu0nhdkV6RT-j79Ycs6XCU/edit) Paper review of all 2018 Foundations Curriculum concepts
+
+
 ## Non-internet Activities
+* [End of Year Foundations Review](https://docs.google.com/document/d/1B0FTdj-js3qGm3lDWIHMBsu0nhdkV6RT-j79Ycs6XCU/edit) Paper review of all 2018 Foundations Curriculum concepts
 * [Coding Race Activity](https://docs.google.com/document/d/1OAFZ5bHCTOdDEfPaigZgAlOgh43fwMUOpjY3p6tj5Z8/edit) A team-based debugging activity with several rounds and an answer key. 
 * [Vocabulary Posters](https://docs.google.com/presentation/d/1FHC1TpdMaST1Hl8PMpfumRjsu81tduXCK6ukWrTONNo/edit#slide=id.gd8530fa80_2_5) Great resource to build vocabulary fluency. Print and hang in the classroom or use for flash cards/games. Useful for English Language Learners or visual learners.
 ## Games
