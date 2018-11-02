@@ -21,8 +21,8 @@
 ## Unit 3: HTML Attributes
 * [Tech Giants](https://popcode.org/?snapshot=f0ad1654-c1e5-406f-807b-16e291be2738) Students will use classes and IDs to sort tech giants by color.
 * [HTML/CSS Jeopardy Review Game](playfactile.com/scriptedlyons): [Corresponding Google Form](https://docs.google.com/forms/d/e/1FAIpQLSeFo8Z2IfkdwFU9yHmKvG0RStrVUpXR0wBsxYaEPkJmK5AZjQ/viewform) so all students had to pay attention and fill out to get class credit. Sometimes when you play review games you tend to see only a few students actively trying.  This is a creative way to get 100% participation. Note: Random for $500 has a question about volunteers. Please edit.
-* [Class Selectors Practice](https://docs.google.com/presentation/d/11yorBq3hAdjdpYTHZKrJ3v48AnP_ZgW4Xx6x9kPwTP4/edit?usp=sharing) Here's another way to explain the use of multiple classes.
-* [Extra Slides for Explaining Classes](https://docs.google.com/presentation/d/1PbifBCwHdqhZss_s9U7VHuk1_0-hQzTh6iK6Fjy-HsA/edit#slide=id.g2a652837cc_0_19)
+* [Class Selectors Practice](https://docs.google.com/presentation/d/11yorBq3hAdjdpYTHZKrJ3v48AnP_ZgW4Xx6x9kPwTP4/edit?usp=sharing) Students will practice using classes to organize city landmarks by borough.
+* [Extra Slides for Explaining Classes](https://docs.google.com/presentation/d/1PbifBCwHdqhZss_s9U7VHuk1_0-hQzTh6iK6Fjy-HsA/edit#slide=id.g2a652837cc_0_19)Here's another way to explain the use of multiple classes.
 
 ## Unit 4:  Layout
 * [Box Model Tool](https://popcode.org/?snapshot=29869828-08e1-443f-9648-8dcf5d88e10d) This Popcode allows students to manipulate each of the box model property and values in real-time and see their effects in how the content appears on the page
