@@ -1,5 +1,5 @@
 ## Launch 
-* [Foundations Course Reference Table](https://docs.google.com/document/d/1JAcMfRrQzeYnj2_LKmBFlvyu6KAQLpEw0RvQKkbopjk/preview) - Students should use the reference table as a tool throughout the year.
+* [Foundations Course Reference Table](https://docs.google.com/document/d/1JAcMfRrQzeYnj2_LKmBFlvyu6KAQLpEw0RvQKkbopjk/preview) Students should use the reference table as a tool throughout the year.
 
 ## Unit 0: Routines
 * [Tic, Tac, Toe and Mo'](https://popcode.org/?snapshot=d90054ed-924c-4b02-aedd-ecb1edfbcdaf) Volunteers can use this for the lesson 00.3 Teambuilding, splitting the class into 3 teams and having them answer questions from week 1.
@@ -22,7 +22,7 @@
 * [Tech Giants](https://popcode.org/?snapshot=f0ad1654-c1e5-406f-807b-16e291be2738) Students will use classes and IDs to sort tech giants by color.
 * [HTML/CSS Jeopardy Review Game](playfactile.com/scriptedlyons): [Corresponding Google Form](https://docs.google.com/forms/d/e/1FAIpQLSeFo8Z2IfkdwFU9yHmKvG0RStrVUpXR0wBsxYaEPkJmK5AZjQ/viewform) so all students had to pay attention and fill out to get class credit. Sometimes when you play review games you tend to see only a few students actively trying.  This is a creative way to get 100% participation. Note: Random for $500 has a question about volunteers. Please edit.
 * [Class Selectors Practice](https://docs.google.com/presentation/d/11yorBq3hAdjdpYTHZKrJ3v48AnP_ZgW4Xx6x9kPwTP4/edit?usp=sharing) Students will practice using classes to organize city landmarks by borough.
-* [Extra Slides for Explaining Classes](https://docs.google.com/presentation/d/1PbifBCwHdqhZss_s9U7VHuk1_0-hQzTh6iK6Fjy-HsA/edit#slide=id.g2a652837cc_0_19)Here's another way to explain the use of multiple classes.
+* [Extra Slides for Explaining Classes](https://docs.google.com/presentation/d/1PbifBCwHdqhZss_s9U7VHuk1_0-hQzTh6iK6Fjy-HsA/edit#slide=id.g2a652837cc_0_19) Here's another way to explain the use of multiple classes.
 
 ## Unit 4:  Layout
 * [Box Model Tool](https://popcode.org/?snapshot=29869828-08e1-443f-9648-8dcf5d88e10d) This Popcode allows students to manipulate each of the box model property and values in real-time and see their effects in how the content appears on the page
@@ -35,7 +35,7 @@
 * [Kahoot Units 1-4](https://play.kahoot.it/#/k/97b29216-d134-496d-a9f9-dc8f1c48a385 ) If you're done with the first few units, have some time and want a fun way to review, check out this fun Kahoot quiz.
 
 ## Unit 5: jQuery
-* [jQuery Whack-A-Mole](https://popcode.org/?snapshot=9851a89e-12ee-43a6-86dd-07d8dfb7d0d0)This activity asks the students use .hide() and .show() to create an interactive whack-a-mole game.
+* [jQuery Whack-A-Mole](https://popcode.org/?snapshot=9851a89e-12ee-43a6-86dd-07d8dfb7d0d0) This activity asks the students use .hide() and .show() to create an interactive whack-a-mole game.
 * [Interactive jQuery Reference Table](https://popcode.org/?gist=ad90bdd7a31ba4c0c84c1bec0320a95b) This interactive reference table demonstrates jQuery concepts and is a great way for beginners to see the reference table in action.
 * [jQuery Shopping Page exercise](https://docs.google.com/presentation/d/1MvGB-zKLNpacOVwlU1URWbS6K_6buSvUW1__e_0Floc/edit#slide=id.g12ee5b58a7_0_5) Students use jQuery to create their own online shop
 * [Simpson jQuery project for Extra Practice](https://docs.google.com/presentation/d/1Sb_NK1P2NxphWXwc3glcTY0f6Ee0O_gOfnGBgcMvk9k/edit#slide=id.g193894fb05_0_58) Students will add functunality to their previosuly designed Simpsons webpage.
@@ -44,11 +44,11 @@ In this project, students will use only JQuery to manipulate the page.
 * [jQuery Button Game w/ lesson slides](https://docs.google.com/presentation/d/1CqWPYkYURA_7NAHj_7Oy-02ipjZcGXGFuLaEBfth_2g/edit?usp=sharing) Students will create a fun logic game.
 Students play a brain teaser game, then use jQuery to add new game components. 
 * [Streetfighter Ryu](https://popcode.org/?snapshot=8ce0f905-a3c9-4fbc-a7e8-77843e038557) Students use jQuery event handlers to build a simple streetfighter game! Click [here](http://isvictorious.github.io/jquery-streetfighter/) for demo.
-* [Mario Mini Jquery Review](https://popcode.org/?gist=7197dab2ba1b7d3e29d3b20fea8e87b7)Students use jQuery to build a simple Mario game.
+* [Mario Mini Jquery Review](https://popcode.org/?gist=7197dab2ba1b7d3e29d3b20fea8e87b7) Students use jQuery to build a simple Mario game.
 Solution code is [Here](https://popcode.org/?gist=5de3dc4528f690c220c7ab30d1871fc9)
-* [Pun-A-Thon](https://github.com/ScriptEdcurriculum/curriculum2016/tree/master/year1/units/unit5/projects/project1)This activity asks the students to complete a project that is unfinished using jQuery events.
-* [jQuery Fun House](https://github.com/ScriptEdcurriculum/curriculum2016/tree/master/year1/units/unit5/projects/project2)This activity asks the students to complete a project that is unfinished using jQuery events. Students will need to understand how to use .val() to complete this project.
-* [Simple jQuery Review](https://popcode.org/?gist=841514bbb3b01cf8901cfa839fdb5dbf) - A simple Popcode activity to review jQuery
+* [Pun-A-Thon](https://github.com/ScriptEdcurriculum/curriculum2016/tree/master/year1/units/unit5/projects/project1) This activity asks the students to complete a project that is unfinished using jQuery events.
+* [jQuery Fun House](https://github.com/ScriptEdcurriculum/curriculum2016/tree/master/year1/units/unit5/projects/project2) This activity asks the students to complete a project that is unfinished using jQuery events. Students will need to understand how to use .val() to complete this project.
+* [Simple jQuery Review](https://popcode.org/?gist=841514bbb3b01cf8901cfa839fdb5dbf) A simple Popcode activity to review jQuery
 
 ## Mid-Year Review
 * [Jeopardy](https://docs.google.com/presentation/d/1R3-7fGxamtDVgjeS7oxjGUrwRMk6weSa6pEczrAJXY8/edit#slide=id.g1d0118cf2a_0_406): A review of units 1-5
