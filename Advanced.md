@@ -30,7 +30,9 @@ If you have created your own project, activity, or lesson, please feel free to s
 * [Alternate RPS: Crack the Safe Project](https://github.com/juliapohlmann/crackthesafe) In this unit, coders will create a game to simulate guessing a safe's code. The game will generate a safe code consisting of 4 digits. The user will then enter 4 digits to try and guess the code. The game will then tell the user how many numbers entered are the right number in the correct place and how many numbers were a number that is in the code, but not in the correct place. The user will then try different combinations until they are alerted that they won. To create this project, coders will use jQuery to take user input and display data, the Math Library to generate a random choice, and conditionals to determine the winner.
 * [2.2 Kahoot](https://create.kahoot.it/details/02-2-scripted-salesforce-adv-class/5c93cb9e-013a-4da0-ae81-0d002db20d74) - Variable Practice
 ## Unit 3: Buzzfeed
-* [Calculator Project](https://github.com/ScriptEdcurriculum/curriculum2016/tree/master/year1/units/unit10/projects/project2) -  This project asks the students to create a calculator with basic functionality. This project provides the student with a lot of solution code. Students will need only to create functions for each calculator action.
+* [Calculator Project](https://github.com/ScriptEdcurriculum/curriculum2016/tree/master/year1/units/unit10/projects/project2) -  If you're students aren't keen on the RPS project, give this one a shot. This project asks the students to create a calculator with basic functionality. This project provides the student with a lot of solution code. Students will need only to create functions for each calculator action.
+* [Tic Tac Toe Project](https://github.com/khdou/tictactoe) If you're students aren't keen on the RPS project, give this one a shot. In this unit, coders will create the classic game of tic tac toe in their browser! The user will input moves as player X or O on a tic tac toe board. When a player wins, the game will end and a message will display the winner.
+
 
 ## Unit 4: Playlist
 * [Array and Loop Simple Drills](https://cdn.rawgit.com/megknoll/scripted-array-drills/63b39328/index.html)
@@ -38,7 +40,7 @@ If you have created your own project, activity, or lesson, please feel free to s
 * [Foundations Shopping Cart Lesson](https://docs.google.com/presentation/d/1_I5c2qelCRsds4Lxc6qgVI07gUqo-4KOUBPB8LrdZHg/edit#slide=id.g3e7229ea16_2_0) -  In this project, coders will use forEach loops to iterate over arrays in order to create live shopping carts.
 * [Piglatinizer Project](https://github.com/ScriptEdcurriculum/piglatinizer) - This project uses loops and arrays to transform an English word to Pig Latin.
 
-## Unit 5: Choose your Own Adventure
+## Unit 5: Choose Your Own Adventure
 * [Playlist Project w/ Objects](https://github.com/ScriptEdcurriculum/curriculum17-18/blob/master/advanced/units/unit4) -  This an alternate Playlist project that uses objects instead of just arrays.
 
 ## Unit 6: Giphy
@@ -61,8 +63,8 @@ If you have created your own project, activity, or lesson, please feel free to s
 * [Vocabulary Posters](https://docs.google.com/presentation/d/1FHC1TpdMaST1Hl8PMpfumRjsu81tduXCK6ukWrTONNo/edit#slide=id.gd8530fa80_2_5) - Great resource to build vocabulary fluency. Print and hang in the classroom or use for flash cards/games. Useful for English Language Learners or visual learners.
 
 * [Interactive jQuery Reference Table](https://popcode.org/?snapshot=2982d21a-0fbc-4fb9-b2ca-d64cd775e098) - This interactive reference table demonstrates jQuery concepts and is a great way for beginners to see the reference table in action.
-* [In-Class Hackathon](https://docs.google.com/presentation/d/188SbubVsDb0FaDEQjokigsEAJ1Ucb1uVuJEqee819WE/edit#slide=id.gd82302a88_0_0) - In this project the students are given an in-class hackathon in which they will partner up in small groups to create a project over multiple classes.
-* [Commenting](https://docs.google.com/presentation/d/1s7hDP4IZSXYTwa2vAKLHgzXgZW0gDpCPHp6JK3nqczo/edit?usp=sharing) - In this project the students are asked to read and create comments meaningfully for HTML, CSS and JavaScript.
+* [In-Class Hackathon](https://docs.google.com/presentation/d/188SbubVsDb0FaDEQjokigsEAJ1Ucb1uVuJEqee819WE/edit#slide=id.gd82302a88_0_0) - In this project, the students are given an in-class hackathon in which they will partner up in small groups to create a project over multiple classes.
+* [Commenting](https://docs.google.com/presentation/d/1s7hDP4IZSXYTwa2vAKLHgzXgZW0gDpCPHp6JK3nqczo/edit?usp=sharing) - In this project, the students are asked to read and create comments meaningfully for HTML, CSS and JavaScript.
 * [Termninus](http://web.mit.edu/mprat/Public/web/Terminus/Web/main.html)- Fun game to learn command line
-* [Typing](https://docs.google.com/presentation/d/18-1xt6VBbh5WM6afUbYJOWO2Gd9hgTaMFhZOz6gV6qc/edit?usp=sharing) - In this lesson the students are given type based games that will improve typing skills and speed.
+* [Typing](https://docs.google.com/presentation/d/18-1xt6VBbh5WM6afUbYJOWO2Gd9hgTaMFhZOz6gV6qc/edit?usp=sharing) - In this lesson, the students are given type based games that will improve typing skills and speed.
 * [Codewars](https://www.codewars.com/) and [CodeCombat](https://codecombat.com/) - Great ways to practice coding skills.
