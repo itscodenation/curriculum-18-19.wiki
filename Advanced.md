@@ -32,7 +32,7 @@ If you have created your own project, activity, or lesson, please feel free to s
 ## Unit 3: Buzzfeed
 * [Calculator Project](https://github.com/ScriptEdcurriculum/curriculum2016/tree/master/year1/units/unit10/projects/project2) -  If you're students aren't keen on the RPS project, give this one a shot. This project asks the students to create a calculator with basic functionality. This project provides the student with a lot of solution code. Students will need only to create functions for each calculator action.
 * [Tic Tac Toe Project](https://github.com/khdou/tictactoe) If you're students aren't keen on the RPS project, give this one a shot. In this unit, coders will create the classic game of tic tac toe in their browser! The user will input moves as player X or O on a tic tac toe board. When a player wins, the game will end and a message will display the winner.
-
+* [Calendar Activity](https://popcode.org/?snapshot=dad3634b-caa2-474e-b886-6727f88b7b21) This activity gives students more time to practice calling and working with functions by making a calendar. Here's the [solution code](https://popcode.org/?snapshot=c1d61613-618a-441d-bb49-dc63a54edd88)
 
 ## Unit 4: Playlist
 * [Array and Loop Simple Drills](https://cdn.rawgit.com/megknoll/scripted-array-drills/63b39328/index.html)
