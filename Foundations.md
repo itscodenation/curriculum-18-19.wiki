@@ -49,6 +49,7 @@ Solution code is [Here](https://popcode.org/?gist=5de3dc4528f690c220c7ab30d1871f
 * [Pun-A-Thon](https://github.com/ScriptEdcurriculum/curriculum2016/tree/master/year1/units/unit5/projects/project1) This activity asks the students to complete a project that is unfinished using jQuery events.
 * [jQuery Fun House](https://github.com/ScriptEdcurriculum/curriculum2016/tree/master/year1/units/unit5/projects/project2) This activity asks the students to complete a project that is unfinished using jQuery events. Students will need to understand how to use .val() to complete this project.
 * [Simple jQuery Review](https://popcode.org/?gist=841514bbb3b01cf8901cfa839fdb5dbf) A simple Popcode activity to review jQuery
+* [Pizzeria Project](https://docs.google.com/presentation/d/1_G7KbZGlX1JZkxnYAt7kKJLHMb2EqStCLn2ctrrsE7c/edit#slide=id.g24adb3ed94_0_1) Using your knowledge of jQuery, you will create an interactive website for a pizzeria.
 
 ## Mid-Year Review
 * [Jeopardy](https://docs.google.com/presentation/d/1R3-7fGxamtDVgjeS7oxjGUrwRMk6weSa6pEczrAJXY8/edit#slide=id.g1d0118cf2a_0_406): A review of units 1-5
