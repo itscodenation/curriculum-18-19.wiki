@@ -2,8 +2,8 @@
 * [Foundations Course Reference Table](https://docs.google.com/document/d/1JAcMfRrQzeYnj2_LKmBFlvyu6KAQLpEw0RvQKkbopjk/preview) Students should use the reference table as a tool throughout the year.
 
 ## Guided Notes and Homework
-* [Printing Guide](https://docs.google.com/document/d/1qICMPWJhQmCQzBR1zY3MidVrOmp5x5itdh03JNZykqI/edit) All Guided Notes and Homework linked in one place.
-* [GN & HW with Spanish Translation](https://drive.google.com/drive/folders/17zlAC9aFlQ5h3wEOzmD1C_JnxwO9GZei) Folder with Guided Notes and Homework with Spanish translations.
+* [Printing Guide](https://docs.google.com/document/d/1qICMPWJhQmCQzBR1zY3MidVrOmp5x5itdh03JNZykqI/edit) All Guided Notes, Homework, and Rubrics linked in one place.
+* [GN & HW with Spanish Translation](https://drive.google.com/drive/folders/17zlAC9aFlQ5h3wEOzmD1C_JnxwO9GZei) Folder containing Guided Notes and Homework with Spanish translations.
 
 ## Unit 0: Routines
 * [Tic, Tac, Toe and Mo'](https://popcode.org/?snapshot=d90054ed-924c-4b02-aedd-ecb1edfbcdaf) Volunteers can use this for the lesson 00.3 Teambuilding, splitting the class into 3 teams and having them answer questions from week 1.
