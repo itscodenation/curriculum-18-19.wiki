@@ -37,7 +37,7 @@
 * [Flexbox Zombies](https://geddski.teachable.com/p/flexbox-zombies) A story course in which each section unravels part of the plot, gives you mastery over a new flexbox concept, and presents zombie survival challenges that force you to solidify your new skills like your life depends on it.
 * [CSS Zen Garden](https://github.com/ScriptEdcurriculum/curriculum2016/tree/master/year1/units/unit4/projects/project2) This project asks the students to work in pairs to compete in the online design competition called CSS Zen Garden. Students will style HTML to make creative websites.
 * [Animated Flexbox Playground](https://codepen.io/osublake/full/dMLQJr?utm_source=frontendfocus&utm_medium=email) This playground gives students the opportunity to practice using different Flexbox properties. Have students try the different property and value combinations in this [popcode environment](https://popcode.org/?snapshot=eeb04353-e94d-4ed7-9c00-946f1cfed4fc).
-* [Kahoot Units 1-4](https://play.kahoot.it/#/k/97b29216-d134-496d-a9f9-dc8f1c48a385 ) If you're done with the first few units, have some time and want a fun way to review, check out this fun Kahoot quiz.
+
 
 ## Unit 5: jQuery
 * [jQuery Whack-A-Mole](https://popcode.org/?snapshot=9851a89e-12ee-43a6-86dd-07d8dfb7d0d0) This activity asks the students use .hide() and .show() to create an interactive whack-a-mole game.
