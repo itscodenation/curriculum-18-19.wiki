@@ -52,8 +52,9 @@ Students play a brain teaser game, then use jQuery to add new game components.
 * [Streetfighter Ryu](https://popcode.org/?snapshot=8ce0f905-a3c9-4fbc-a7e8-77843e038557) Students use jQuery event handlers to build a simple streetfighter game! Click [here](http://isvictorious.github.io/jquery-streetfighter/) for demo.
 * [Mario Mini Jquery Review](https://popcode.org/?gist=7197dab2ba1b7d3e29d3b20fea8e87b7) Students use jQuery to build a simple Mario game.
 Solution code is [Here](https://popcode.org/?gist=5de3dc4528f690c220c7ab30d1871fc9)
-* [Pun-A-Thon](https://github.com/ScriptEdcurriculum/curriculum2016/tree/master/year1/units/unit5/projects/project1) This activity asks the students to complete a project that is unfinished using jQuery events.
-* [jQuery Fun House](https://github.com/ScriptEdcurriculum/curriculum2016/tree/master/year1/units/unit5/projects/project2) This activity asks the students to complete a project that is unfinished using jQuery events. Students will need to understand how to use .val() to complete this project.
+* [jQuery Jokester](https://github.com/ScriptEdcurriculum/curriculum2016/tree/master/year1/units/unit5/projects/project1) Using their knowledge of jQuery, students will create a joke machine.
+Objective: Coders will be able to build a webpage that uses jQuery event handlers to tell jokes when the user interacts with the page
+* [jQuery Fun House](https://docs.google.com/presentation/d/17LMUtvZRFerKEiwlp7etAliCn3-7ZcsxR8sjIGmrZq4/edit#slide=id.g1b32623398_0_0) This activity asks the students to complete a project that is unfinished using jQuery events. Students will need to understand how to use .val() to complete this project.
 * [Simple jQuery Review](https://popcode.org/?gist=841514bbb3b01cf8901cfa839fdb5dbf) A simple Popcode activity to review jQuery
 * [Pizzeria Project](https://docs.google.com/presentation/d/1_G7KbZGlX1JZkxnYAt7kKJLHMb2EqStCLn2ctrrsE7c/edit#slide=id.g24adb3ed94_0_1) Using your knowledge of jQuery, you will create an interactive website for a pizzeria.
 
