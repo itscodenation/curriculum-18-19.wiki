@@ -32,6 +32,7 @@
 ## Unit 4:  Layout
 * [Box Model Tool](https://popcode.org/?snapshot=29869828-08e1-443f-9648-8dcf5d88e10d) This Popcode allows students to manipulate each of the box model property and values in real-time and see their effects in how the content appears on the page
 * [Box Model Lesson 2](https://docs.google.com/presentation/d/14XyZZQKa_j6e2NQTyd3vYLzAh6wrANohWPsx-AL3YM0/edit#slide=id.g1f7d30a700_0_0) This lesson gives students another chance to work through the box model.
+* [Flexbox with Nested Divs example](https://popcode.org/?snapshot=c5799dbb-b4bd-400a-90c9-84b15f353fb3) Use this popcode page to help illustrate how flexboxes/divs behave with multiple levels of nesting.
 * [Flexbox Froggy](https://flexboxfroggy.com/) Flexbox Froggy, a game where you help Froggy and friends by writing CSS code!
 * [Flexbox Defense](http://www.flexboxdefense.com/) Write CSS code to move defense towers into place to attack against enemies!
 * [Flexbox Zombies](https://geddski.teachable.com/p/flexbox-zombies) A story course in which each section unravels part of the plot, gives you mastery over a new flexbox concept, and presents zombie survival challenges that force you to solidify your new skills like your life depends on it.
