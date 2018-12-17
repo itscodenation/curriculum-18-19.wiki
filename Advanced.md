@@ -71,4 +71,4 @@ If you have created your own project, activity, or lesson, please feel free to s
 * [Termninus](http://web.mit.edu/mprat/Public/web/Terminus/Web/main.html)- Fun game to learn command line
 * [Typing](https://docs.google.com/presentation/d/18-1xt6VBbh5WM6afUbYJOWO2Gd9hgTaMFhZOz6gV6qc/edit?usp=sharing) - In this lesson, the students are given type based games that will improve typing skills and speed.
 * [Codewars](https://www.codewars.com/) and [CodeCombat](https://codecombat.com/) - Great ways to practice coding skills.
-* [Designing in Tech] (https://www.slideshare.net/NickVolpe/designing-in-tech) For students interested in design: A crash course in UI, UX, and the design of digital products.
+* [Designing in Tech](https://www.slideshare.net/NickVolpe/designing-in-tech) For students interested in design: A crash course in UI, UX, and the design of digital products.
