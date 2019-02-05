@@ -65,6 +65,7 @@ Objective: Coders will be able to build a webpage that uses jQuery event handler
 * [School Website Rebuild](https://github.com/ScriptEdcurriculum/curriculum2016/tree/master/year1/units/unitReview/topics/topic3): Students will use their knowledge thus far to build their school's website.
 * [Foundations Comprehensive Review](https://docs.google.com/presentation/d/1nmt2TUydnW8RBDlbXtWZ8IvXGNkvLoYJ6XptXshDn_o/edit?copiedFromTrash#slide=id.g2a0a195710_0_5), [Guided Notes](https://drive.google.com/open?id=1-KnaVp9mqT7e8Js3YIXa0ctCc8BZiufmjbzlOd4CdcA)
 * [Foundations Review 2](https://docs.google.com/presentation/d/1fadeM8qogFHBPBLIF0Z8_9JOLCug_pEJ22ChM1bbKGs/edit#slide=id.g2a89c85d43_0_86)
+* [Pet Shelter Review Project](https://docs.google.com/presentation/d/1dUFwzp5RapSLrUo5DDdrCY8F2PCWUVmCIDDjDLGrwgw/edit?usp=sharing) - This guided project allows students to review concepts from units 1-5.
 
 ## Unit 6: Variables
 * [Kim and Kayne MadLibs](https://gist.github.com/Bijesse/fc6d7f083812193edde5ac3f9865d11a) Lots of jQuery. Uses variables to store parts of speech
