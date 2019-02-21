@@ -68,7 +68,7 @@ Objective: Coders will be able to build a webpage that uses jQuery event handler
 * [Pet Shelter Review Project](https://docs.google.com/presentation/d/1dUFwzp5RapSLrUo5DDdrCY8F2PCWUVmCIDDjDLGrwgw/edit?usp=sharing) - This guided project allows students to review concepts from units 1-5.
 
 ## Unit 6: Variables
-* [Kim and Kayne MadLibs](https://gist.github.com/Bijesse/fc6d7f083812193edde5ac3f9865d11a) Lots of jQuery. Uses variables to store parts of speech
+* [Kim and Kayne MadLibs](https://popcode.org/?snapshot=760dd59e-d131-45c0-86fd-558448aefa04) Lots of jQuery. Uses variables to store parts of speech
 * [jQuery Chat App](https://docs.google.com/presentation/d/18FW4QA7NVAMQOajZZY3HTKWc_uxRyzHpUIAseL50mvg/edit#slide=id.g14ecb9111c_1_0) Students will review jQuery, .val(), and create a chat app. 
 * [Input, values and events](https://popcode.org/?gist=784f790aa8c5c269cd23fa030b44c61c)
 more advanced do-now with step-by-step in code
