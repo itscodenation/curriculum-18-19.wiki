@@ -45,6 +45,7 @@ If you have created your own project, activity, or lesson, please feel free to s
 
 ## Unit 5: Choose Your Own Adventure
 * [Playlist Project w/ Objects](https://github.com/ScriptEdcurriculum/curriculum17-18/blob/master/advanced/units/unit4) -  This an alternate Playlist project that uses objects instead of just arrays.
+* [Kahoot - Array Review](https://play.kahoot.it/#/?quizId=3d033c8b-c1a3-4c6b-9cfc-2f847fbc3981) - This is a good review of arrays which could be helpful before starting Objects since syntax is similar
 
 ## Unit 6: Giphy
 * [API Practice Activity](https://popcode.org/?snapshot=bdbb3e82-d31d-49c8-bb32-4db29a79ccb4) - Great way to practice APIs
