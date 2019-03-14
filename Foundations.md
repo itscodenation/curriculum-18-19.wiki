@@ -137,6 +137,7 @@ And these additional activities and projects:
 * [Flexbox Zombies](https://geddski.teachable.com/p/flexbox-zombies) A story course in which each section unravels part of the plot, gives you mastery over a new flexbox concept, and presents zombie survival challenges that force you to solidify your new skills like your life depends on it.
 * [Flexbox Defense](http://www.flexboxdefense.com/) Write CSS code to move defense towers into place to attack against enemies!
 ## Other
+* [Women's History Month Slides](https://docs.google.com/presentation/d/1jUI2zm6j2BdAw0fy6a4GOwrIsS4vf5pyc-p-lieYj58/edit#slide=id.g52a726f460_0_0)
 * [Student Commitment Slides]( https://docs.google.com/presentation/d/15wMJugdHI0ErqdFXxmtaKvRDAu_xtI3rCjIoY9DaulE/edit#slide=id.g1177132f21_0_0) Are you having a slump and struggling to get students motivated and excited to come to class? These slides may help.
 * [Psuedocode Review](https://docs.google.com/presentation/d/10Sg5hQ7f7NOav7qX7UphBPTmY_neW_rZF1xCa1DbyDA/edit#slide=id.g4b2df5abe8_1_53) Quick reteach of psuedocode -- how to do it and why it's helpful!
 * [ Random Student Generator](https://studentpicker.herokuapp.com/index.html) Use this tool to select a student at random to call on or have participate in class.
