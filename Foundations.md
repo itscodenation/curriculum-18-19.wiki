@@ -87,7 +87,7 @@ more advanced do-now with step-by-step in code
 * [Vending Machine Project](https://docs.google.com/presentation/d/1N0r4FY5V_f8-tNTtJRKbQBG05O4g8QfmdVtZHEoTCPY/edit?usp=sharing) Create an interactive webpage using different conditional statements.
 
 ## Unit 8: Arrays and Loops
-* [Simple drills](https://cdn.rawgit.com/megknoll/scripted-array-drills/63b39328/index.html) - Array is provided, students write the loops to display them (Billboard Hot 100, 100 tallest mountains, 50 states, class grades): 
+* [Simple drills](https://popcode.org/?snapshot=4ea146ac-3ef1-4f18-bada-75aec0f5e84e) - Array is provided, students write the loops to display them to webpage (4 drills in increasing difficulty) 
 * [Random Cell Colors - ](https://popcode.org/?snapshot=958ca87a-7726-4316-b0f7-178e8fff08f9)
 Loop in jQuery, random numbers, and setInterval
 * [Color Changer Project](https://gist.github.com/Bijesse/2bd1a0e863835921e4baedd2ab4ff8ee) A project that uses jQuery and an array to change the background color of a webpage.
