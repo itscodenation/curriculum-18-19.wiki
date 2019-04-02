@@ -85,6 +85,7 @@ more advanced do-now with step-by-step in code
 * [The Login Page](https://popcode.org/?gist=447996f8c8c6f24e9b1144ff6be1be34) Want to make your own Login page? Check this out! [Demo](https://popcode.org/?snapshot=4865856b-4e6a-48ce-b11c-c8bcd3ed6974);
 * [Password Guesser](https://github.com/ScriptEdcurriculum/curriculum2016/tree/master/year1/units/unit9/projects/project1) This project has the students combine their knowledge of variables, strings, and conditionals with previously learned skills to create a word guessing game.
 * [Vending Machine Project](https://docs.google.com/presentation/d/1N0r4FY5V_f8-tNTtJRKbQBG05O4g8QfmdVtZHEoTCPY/edit?usp=sharing) Create an interactive webpage using different conditional statements.
+* [JavaScript Review (units 5-7) Jeopardy Game](https://jeopardylabs.com/play/not-jeopardy-jeopardy-javascript-review-3)
 
 ## Unit 8: Arrays and Loops
 * [Simple drills](https://popcode.org/?snapshot=4ea146ac-3ef1-4f18-bada-75aec0f5e84e) - Array is provided, students write the loops to display them to webpage (4 drills in increasing difficulty) 
