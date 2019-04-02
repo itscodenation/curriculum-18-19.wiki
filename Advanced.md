@@ -38,7 +38,7 @@ If you have created your own project, activity, or lesson, please feel free to s
 * [Calendar Activity](https://popcode.org/?snapshot=dad3634b-caa2-474e-b886-6727f88b7b21) This activity gives students more time to practice calling and working with functions by making a calendar. It also gives students an opportunity to review flexbox concepts if they haven't mastered them, review class selectors, and preview Unit 4 concepts. Here's the [solution code](https://popcode.org/?snapshot=c1d61613-618a-441d-bb49-dc63a54edd88)
 
 ## Unit 4: Playlist
-* [Array and Loop Simple Drills](https://cdn.rawgit.com/megknoll/scripted-array-drills/63b39328/index.html)
+* [Array and Loop Simple Drills](https://popcode.org/?snapshot=4ea146ac-3ef1-4f18-bada-75aec0f5e84e)
 * [Color Changer Project](https://popcode.org/?snapshot=56b32233-6764-4864-af98-d7de38fa1284) - In this project, students loop through an array to display random colors.
 * [Foundations Shopping Cart Lesson](https://docs.google.com/presentation/d/1_I5c2qelCRsds4Lxc6qgVI07gUqo-4KOUBPB8LrdZHg/edit#slide=id.g3e7229ea16_2_0) -  In this project, coders will use forEach loops to iterate over arrays in order to create live shopping carts.
 * [Piglatinizer Project](https://github.com/ScriptEdcurriculum/piglatinizer) - This project uses loops and arrays to transform an English word to Pig Latin.
