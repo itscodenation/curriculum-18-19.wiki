@@ -50,6 +50,7 @@ If you have created your own project, activity, or lesson, please feel free to s
 
 ## Unit 6: Giphy
 * [API Practice Activity](https://popcode.org/?snapshot=bdbb3e82-d31d-49c8-bb32-4db29a79ccb4) - Great way to practice APIs
+* [Pokemon API Battleground Extension Activity](https://popcode.org/?snapshot=0fc6fc8c-adc5-43d3-a252-95d16544f4f9) - Similar to the Do Now activities, this asks students to make two ajax calls to compare two Pokemon and then write a conditional to determine who would win 
 * [Curated List of Free APIs](https://github.com/toddmotto/public-apis/blob/145ea881b2b15034d7207f7f7b6a781994fbb574/README.md) : Do students want more practice with APIs? Check out this list.
 
 ## Unit 7: Client Project
