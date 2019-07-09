@@ -88,6 +88,7 @@ more advanced do-now with step-by-step in code
 * [JavaScript Review (units 5-7) Jeopardy Game](https://jeopardylabs.com/play/not-jeopardy-jeopardy-javascript-review-3)
 
 ## Unit 8: Arrays and Loops
+*[Array Practice](https://popcode.org/?snapshot=9af5bd80-b651-4098-907d-f68af96b5d2a) Array creation and indexing drills
 * [Simple drills](https://popcode.org/?snapshot=4ea146ac-3ef1-4f18-bada-75aec0f5e84e) - Array is provided, students write the loops to display them to webpage (4 drills in increasing difficulty) 
 * [Random Cell Colors - ](https://popcode.org/?snapshot=958ca87a-7726-4316-b0f7-178e8fff08f9)
 Loop in jQuery, random numbers, and setInterval
